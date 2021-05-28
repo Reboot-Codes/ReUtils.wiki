@@ -1,5 +1,3 @@
-# List of Commands
-
 All the commands for this plugin.
 
 ## ExperienceUtils
