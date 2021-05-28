@@ -1,1 +1,1 @@
-New wiki coming soon! Use this for now. 😄
+New wiki coming soon!😄
